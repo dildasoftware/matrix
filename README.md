@@ -20,12 +20,9 @@ We built it as a team at the **Sabancı & AgeSA Insurtech CodeNight** in March 2
 
 ## The star of the show: BES Tower 🏗️
 
-<table>
-<tr>
-<td width="300"><img src="docs/bes-tower.gif" width="290" alt="BES Tower gameplay: coloured blocks are stacked into a swaying tower while the food and social bars run down" /></td>
-<td>
-
 Stack your savings without forgetting to live. If the tower tips over, or your food or social bar hits zero, the simulation ends.
+
+<p align="center"><img src="docs/bes-tower.gif" width="270" alt="BES Tower gameplay: coloured blocks are stacked into a swaying tower while the food and social bars run down" /></p>
 
 | Block | What it does | The catch |
 | :-- | :-- | :-- |
@@ -35,10 +32,6 @@ Stack your savings without forgetting to live. If the tower tips over, or your f
 | 🟨 **State support** | Fund +2, wider block | Shows up only 1 time in 10 |
 
 The lesson is in the balance: saving everything loses, and so does spending everything.
-
-</td>
-</tr>
-</table>
 
 ## Look around 🟢
 
@@ -96,15 +89,13 @@ It also calls `GET /health` to show whether the Oracle is online.
 
 ```text
 matrix/
-├── matrix-app/
-│   └── src/
-│       ├── app/                 # Pages: intro, login, dashboard, quiz, games, leaderboard
-│       └── components/
-│           ├── games/bes-tower/ # Canvas game: engine, balance physics, sound
-│           ├── games/           # Matching and memory games
-│           └── ui/              # Code rain, navigation, Oracle chat
-├── *.csv                        # Hackathon datasets
-└── docs/                        # Images for this page
+├── matrix-app/src/
+│   ├── app/              # Pages and routes
+│   └── components/
+│       ├── games/        # BES Tower, matching, memory
+│       └── ui/           # Code rain, menu, Oracle chat
+├── *.csv                 # Hackathon datasets
+└── docs/                 # Images for this page
 ```
 
 ## Good to know 🌱
